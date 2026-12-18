@@ -130,21 +130,4 @@ Test inputs (`evidence/test_inputs/`) are synthetic variants of the practice dat
 - Multiple comparisons on one small dataset - patterns may be chance.
 - Findings apply to this fictional dataset only and are not unique-customer churn rates.
 
-## 11. Installation instructions
-Requires Python 3.9+.
-```bash
-cd customer-churn-analysis
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-```
 
-## 12. How to run the project
-```bash
-python run_analysis.py            # validate data, create tables, plots, key findings
-python run_validation_tests.py    # run and record validation tests T01-T11
-jupyter notebook notebooks/customer_churn_eda.ipynb   # open the notebook (Run All)
-# or execute it headless:
-jupyter nbconvert --to notebook --execute --inplace notebooks/customer_churn_eda.ipynb
-```
-All paths are relative to the project folder, so the project can be run from any location. The scripts exit with code 1 and print a clear message (writing no results) if the input is empty, has missing required columns/values or invalid values; use `--input <file>` to analyse another CSV with the same fields.
