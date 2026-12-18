@@ -1,0 +1,95 @@
+{
+  "rows": 160,
+  "columns": 6,
+  "dtypes": {
+    "customer_id": "object",
+    "tenure_months": "int64",
+    "monthly_charge": "int64",
+    "tickets": "int64",
+    "contract": "object",
+    "churn": "int64"
+  },
+  "missing_values": {
+    "customer_id": 0,
+    "tenure_months": 0,
+    "monthly_charge": 0,
+    "tickets": 0,
+    "contract": 0,
+    "churn": 0
+  },
+  "exact_duplicate_rows": 0,
+  "unique_customer_ids": 8,
+  "repeated_customer_id_rows": 152,
+  "rows_per_customer_id_min": 20,
+  "rows_per_customer_id_max": 20,
+  "numeric_summary": {
+    "tenure_months": {
+      "count": 160.0,
+      "mean": 30.43,
+      "std": 18.14,
+      "min": 1.0,
+      "25%": 15.0,
+      "50%": 27.5,
+      "75%": 47.0,
+      "max": 60.0
+    },
+    "monthly_charge": {
+      "count": 160.0,
+      "mean": 496.14,
+      "std": 228.39,
+      "min": 104.0,
+      "25%": 320.25,
+      "50%": 511.5,
+      "75%": 683.25,
+      "max": 897.0
+    },
+    "tickets": {
+      "count": 160.0,
+      "mean": 3.78,
+      "std": 2.62,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 4.0,
+      "75%": 6.0,
+      "max": 8.0
+    },
+    "churn": {
+      "count": 160.0,
+      "mean": 0.2,
+      "std": 0.4,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0
+    }
+  },
+  "churn_counts": {
+    "0": 128,
+    "1": 32
+  },
+  "contract_counts": {
+    "Quarterly": 55,
+    "Annual": 54,
+    "Monthly": 51
+  },
+  "ticket_counts": {
+    "0": 19,
+    "1": 24,
+    "2": 17,
+    "3": 18,
+    "4": 15,
+    "5": 19,
+    "6": 16,
+    "7": 15,
+    "8": 17
+  },
+  "tenure_range": [
+    1,
+    60
+  ],
+  "monthly_charge_range": [
+    104,
+    897
+  ]
+}

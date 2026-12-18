@@ -1,0 +1,17 @@
+EVIDENCE LOG: T05 - Missing value: one row has a blank tenure_months
+Command: python run_analysis.py --input evidence\test_inputs\T05_missing_tenure_value.csv --output-dir evidence\test_runs\T05\outputs --processed-dir evidence\test_runs\T05\processed
+Exit code: 1
+--- STDOUT ---
+[1/5] Loading input: evidence\test_inputs\T05_missing_tenure_value.csv
+WARNING: customer_id is not unique: 8 distinct IDs across 160 records (152 repeated occurrences). Records are NOT deduplicated or aggregated; all rates are record-level and unique-customer churn cannot be reliably calculated.
+--- STDERR ---
+ERROR: input failed validation:
+  - Column 'tenure_months' has 1 missing value(s); values are not imputed.
+Analysis stopped. No outputs were generated.
+--- DETAILS ---
+Files written by this run: none
+--- CHECKS ---
+[OK] Exit code is 1 (controlled failure)
+[OK] Error message contains: ''tenure_months' has 1 missing value'
+[OK] No Python traceback shown to the user
+[OK] No plots, summaries or processed data were written

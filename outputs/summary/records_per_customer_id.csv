@@ -1,0 +1,9 @@
+customer_id,records,records_with_churn_1,distinct_churn_values,distinct_contract_values,distinct_ticket_values,tenure_min,tenure_max
+CUSTOMER-001,20,7,2,3,8,1,59
+CUSTOMER-002,20,6,2,3,9,2,58
+CUSTOMER-003,20,1,2,3,9,4,58
+CUSTOMER-004,20,6,2,3,8,1,57
+CUSTOMER-005,20,3,2,3,8,2,57
+CUSTOMER-006,20,3,2,3,8,6,58
+CUSTOMER-007,20,2,2,3,9,2,60
+CUSTOMER-008,20,4,2,3,9,7,60

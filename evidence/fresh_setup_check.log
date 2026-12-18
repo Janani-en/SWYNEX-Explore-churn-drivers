@@ -1,0 +1,8 @@
+FRESH SETUP CHECK (performed during final review, after the records-vs-customers correction)
+Procedure: copied the project to a new folder, deleted outputs/plots, outputs/summary and data/processed,
+created a new virtual environment, ran `pip install -r requirements.txt`, then:
+  python run_analysis.py                -> completed, 8 plots regenerated
+  python run_validation_tests.py        -> 11 of 11 tests passed
+  jupyter nbconvert --execute notebook  -> executed with 0 error outputs
+Result: regenerated summary CSV files, key_findings.md, data_quality_report.md and data/processed/churn_working.csv
+were byte-identical to the project copy. Plots were regenerated (8 files); they were not byte-compared.

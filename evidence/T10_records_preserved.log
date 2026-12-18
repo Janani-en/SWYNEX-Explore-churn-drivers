@@ -1,0 +1,8 @@
+EVIDENCE LOG: T10 - Records preserved
+Command: compare data/processed/churn_working.csv with data/original/practice-data.csv
+--- DETAILS ---
+original rows=160, working rows=160, distinct customer_id=8
+--- CHECKS ---
+[OK] Working file has the same number of records as the original (160)
+[OK] Working file still has 8 distinct customer_id values on 160 records
+[OK] Original columns in the working file are identical to the original (no values changed)

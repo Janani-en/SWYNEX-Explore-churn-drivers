@@ -1,0 +1,17 @@
+EVIDENCE LOG: T03 - Constraint violation: one row has churn = 2 (allowed values are 0 and 1)
+Command: python run_analysis.py --input evidence\test_inputs\T03_invalid_churn_value.csv --output-dir evidence\test_runs\T03\outputs --processed-dir evidence\test_runs\T03\processed
+Exit code: 1
+--- STDOUT ---
+[1/5] Loading input: evidence\test_inputs\T03_invalid_churn_value.csv
+WARNING: customer_id is not unique: 8 distinct IDs across 160 records (152 repeated occurrences). Records are NOT deduplicated or aggregated; all rates are record-level and unique-customer churn cannot be reliably calculated.
+--- STDERR ---
+ERROR: input failed validation:
+  - Column 'churn' has unexpected value(s) [2]; allowed values are [0, 1].
+Analysis stopped. No outputs were generated.
+--- DETAILS ---
+Files written by this run: none
+--- CHECKS ---
+[OK] Exit code is 1 (controlled failure)
+[OK] Error message contains: 'unexpected value(s) [2]'
+[OK] No Python traceback shown to the user
+[OK] No plots, summaries or processed data were written

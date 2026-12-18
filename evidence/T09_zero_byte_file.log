@@ -1,0 +1,15 @@
+EVIDENCE LOG: T09 - Empty input: completely empty (zero-byte) file
+Command: python run_analysis.py --input evidence\test_inputs\T09_zero_byte.csv --output-dir evidence\test_runs\T09\outputs --processed-dir evidence\test_runs\T09\processed
+Exit code: 1
+--- STDOUT ---
+[1/5] Loading input: evidence\test_inputs\T09_zero_byte.csv
+--- STDERR ---
+ERROR: Input file is empty (no header or data): evidence\test_inputs\T09_zero_byte.csv
+Analysis stopped. No outputs were generated.
+--- DETAILS ---
+Files written by this run: none
+--- CHECKS ---
+[OK] Exit code is 1 (controlled failure)
+[OK] Error message contains: 'Input file is empty'
+[OK] No Python traceback shown to the user
+[OK] No plots, summaries or processed data were written

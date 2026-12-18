@@ -1,0 +1,8 @@
+EVIDENCE LOG: T07 - Original inputs preserved
+Command: sha256 comparison with data/original/CHECKSUMS.sha256
+--- DETAILS ---
+practice-data.csv: expected 656f4e65a8ffc8c2... actual 656f4e65a8ffc8c2... match
+data-dictionary.csv: expected f6e01dcc2e0c1e16... actual f6e01dcc2e0c1e16... match
+validation-template.csv: expected 559469c6637a84f0... actual 559469c6637a84f0... match
+--- CHECKS ---
+[OK] All original input files match the SHA-256 recorded when they were copied

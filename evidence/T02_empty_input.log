@@ -1,0 +1,16 @@
+EVIDENCE LOG: T02 - Missing or empty input: CSV with a header but 0 data rows
+Command: python run_analysis.py --input evidence\test_inputs\T02_header_only.csv --output-dir evidence\test_runs\T02\outputs --processed-dir evidence\test_runs\T02\processed
+Exit code: 1
+--- STDOUT ---
+[1/5] Loading input: evidence\test_inputs\T02_header_only.csv
+--- STDERR ---
+ERROR: input failed validation:
+  - Input has a header but contains 0 data rows.
+Analysis stopped. No outputs were generated.
+--- DETAILS ---
+Files written by this run: none
+--- CHECKS ---
+[OK] Exit code is 1 (controlled failure)
+[OK] Error message contains: '0 data rows'
+[OK] No Python traceback shown to the user
+[OK] No plots, summaries or processed data were written

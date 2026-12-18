@@ -1,0 +1,15 @@
+EVIDENCE LOG: T06 - Non-existent input file
+Command: python run_analysis.py --input evidence\test_inputs\does_not_exist.csv --output-dir evidence\test_runs\T06\outputs --processed-dir evidence\test_runs\T06\processed
+Exit code: 1
+--- STDOUT ---
+[1/5] Loading input: evidence\test_inputs\does_not_exist.csv
+--- STDERR ---
+ERROR: Input file not found: evidence\test_inputs\does_not_exist.csv
+Analysis stopped. No outputs were generated.
+--- DETAILS ---
+Files written: none
+--- CHECKS ---
+[OK] Exit code is 1
+[OK] Message says input file not found
+[OK] No traceback
+[OK] Nothing written

@@ -1,0 +1,20 @@
+EVIDENCE LOG: T08 - Reproducibility
+Command: two runs of run_analysis.py into separate folders
+--- CHECKS ---
+[OK] Both runs exit with code 0
+[OK] At least 10 output files compared
+[OK] Identical: evidence\test_runs\T08\run_a\outputs\summary\chi_square_tests.csv
+[OK] Identical: evidence\test_runs\T08\run_a\outputs\summary\churn_by_contract.csv
+[OK] Identical: evidence\test_runs\T08\run_a\outputs\summary\churn_by_tenure_group.csv
+[OK] Identical: evidence\test_runs\T08\run_a\outputs\summary\churn_by_ticket_count.csv
+[OK] Identical: evidence\test_runs\T08\run_a\outputs\summary\churn_by_ticket_group.csv
+[OK] Identical: evidence\test_runs\T08\run_a\outputs\summary\churn_overall.csv
+[OK] Identical: evidence\test_runs\T08\run_a\outputs\summary\correlation_matrix_pearson.csv
+[OK] Identical: evidence\test_runs\T08\run_a\outputs\summary\correlation_matrix_spearman.csv
+[OK] Identical: evidence\test_runs\T08\run_a\outputs\summary\correlation_spearman_with_churn.csv
+[OK] Identical: evidence\test_runs\T08\run_a\outputs\summary\key_findings.md
+[OK] Identical: evidence\test_runs\T08\run_a\outputs\summary\monthly_charge_by_churn.csv
+[OK] Identical: evidence\test_runs\T08\run_a\outputs\summary\records_per_customer_id.csv
+[OK] Identical: evidence\test_runs\T08\run_a\outputs\validation\data_quality_report.json
+[OK] Identical: evidence\test_runs\T08\run_a\outputs\validation\data_quality_report.md
+[OK] Identical: evidence\test_runs\T08\run_a\processed\churn_working.csv

@@ -1,0 +1,5 @@
+,tenure_months,monthly_charge,tickets,churn
+tenure_months,1.0,-0.171,0.107,-0.14
+monthly_charge,-0.171,1.0,-0.007,-0.069
+tickets,0.107,-0.007,1.0,0.073
+churn,-0.14,-0.069,0.073,1.0

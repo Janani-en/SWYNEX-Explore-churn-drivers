@@ -1,0 +1,17 @@
+EVIDENCE LOG: T11 - Records vs customers terminology
+Command: text checks on summary tables, findings, README, notebook and plot code
+--- DETAILS ---
+Note: plot images are checked through the plotting code labels, and visually reviewed separately.
+--- CHECKS ---
+[OK] churn_by_tenure_group.csv has 'records' and 'record_churn_rate_pct' and no 'customers'/'churn_rate_pct' column
+[OK] churn_by_ticket_group.csv has 'records' and 'record_churn_rate_pct' and no 'customers'/'churn_rate_pct' column
+[OK] churn_by_ticket_count.csv has 'records' and 'record_churn_rate_pct' and no 'customers'/'churn_rate_pct' column
+[OK] churn_by_contract.csv has 'records' and 'record_churn_rate_pct' and no 'customers'/'churn_rate_pct' column
+[OK] churn_overall.csv has 'records' and no 'customers' column
+[OK] monthly_charge_by_churn.csv has 'records' and no 'customers' column
+[OK] key_findings.md says 'record-level' and 'NOT unique-customer'
+[OK] data_quality_report.md says records are not unique customers
+[OK] README states record-level churn rates and the repeated-ID limitation
+[OK] Notebook markdown states record-level rates and the repeated-ID limitation
+[OK] Plot code uses 'Record-level churn rate' axis/legend labels and 'Number of records'
+[OK] No phrase presenting record rates as customer rates in README / notebook / findings / plot code (explicit negations such as "does not mean ...% of customers" are excluded)

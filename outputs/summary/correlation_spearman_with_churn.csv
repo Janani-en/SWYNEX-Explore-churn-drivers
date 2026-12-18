@@ -1,0 +1,4 @@
+feature,spearman_rho_with_churn,p_value
+tenure_months,-0.14,0.0783
+monthly_charge,-0.069,0.3882
+tickets,0.073,0.3575

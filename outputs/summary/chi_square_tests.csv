@@ -1,0 +1,4 @@
+comparison,chi2,dof,p_value,min_expected_count
+Tenure group vs churn,6.379,4,0.1726,5.4
+Ticket group vs churn,1.731,2,0.4209,9.6
+Contract type vs churn,0.193,2,0.9082,10.2

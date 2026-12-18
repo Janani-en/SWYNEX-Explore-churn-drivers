@@ -1,0 +1,42 @@
+EVIDENCE LOG: T01 - Normal case
+Command: python run_analysis.py
+Exit code: 0
+--- STDOUT ---
+[1/5] Loading input: data\original\practice-data.csv
+WARNING: customer_id is not unique: 8 distinct IDs across 160 records (152 repeated occurrences). Records are NOT deduplicated or aggregated; all rates are record-level and unique-customer churn cannot be reliably calculated.
+[2/5] Validation passed: 160 rows, 6 columns, 1 warning(s)
+[3/5] Preparing working copy (no values replaced or dropped)
+[4/5] Computing churn-rate tables and statistics
+[5/5] Saving plots
+Done. Outputs written to: outputs  |  working data: data\processed\churn_working.csv
+--- STDERR ---
+(empty)
+--- DETAILS ---
+Plots:
+outputs\plots\01_numeric_distributions.png
+outputs\plots\02_churn_distribution.png
+outputs\plots\03_churn_rate_by_tenure_group.png
+outputs\plots\04_churn_rate_by_ticket_group.png
+outputs\plots\05_churn_rate_by_ticket_count.png
+outputs\plots\06_churn_rate_by_contract.png
+outputs\plots\07_monthly_charge_by_churn.png
+outputs\plots\08_correlation_heatmap.png
+Summary files:
+outputs\summary\chi_square_tests.csv
+outputs\summary\churn_by_contract.csv
+outputs\summary\churn_by_tenure_group.csv
+outputs\summary\churn_by_ticket_count.csv
+outputs\summary\churn_by_ticket_group.csv
+outputs\summary\churn_overall.csv
+outputs\summary\correlation_matrix_pearson.csv
+outputs\summary\correlation_matrix_spearman.csv
+outputs\summary\correlation_spearman_with_churn.csv
+outputs\summary\key_findings.md
+outputs\summary\monthly_charge_by_churn.csv
+outputs\summary\records_per_customer_id.csv
+--- CHECKS ---
+[OK] Exit code is 0
+[OK] Output says validation passed with 160 rows and 6 columns
+[OK] 8 plot files exist
+[OK] Key findings and churn-rate tables exist
+[OK] Processed working file has 160 rows
